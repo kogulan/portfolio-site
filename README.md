@@ -27,4 +27,4 @@ npm run preview
 
 ## Deployment
 
-Pushing to `main` triggers [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), which installs dependencies, runs TypeScript checks, builds the Vite bundle with `base: '/portfolio-site/'`, and deploys to GitHub Pages.
+Pushing to `master` triggers [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), which installs dependencies, runs TypeScript checks, builds the Vite bundle with `base: '/portfolio-site/'`, and deploys to GitHub Pages.
